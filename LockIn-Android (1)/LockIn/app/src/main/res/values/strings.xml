@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LockIn</string>
+    <string name="accessibility_service_label">LockIn Focus Guard</string>
+    <string name="accessibility_service_description">Monitors Instagram, TikTok, and YouTube to block short-form feeds (Reels, TikTok, Shorts) when your banked scroll time is zero. No personal content is collected or sent off your device.</string>
+    <string name="notification_channel_study_name">Study Session Timer</string>
+    <string name="notification_channel_study_desc">Shows your live study countdown and earned scroll time.</string>
+    <string name="notification_channel_pass_name">Unlock Pass</string>
+    <string name="notification_channel_pass_desc">Alerts when a scroll unlock pass is active or expires.</string>
+</resources>

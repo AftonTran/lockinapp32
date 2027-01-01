@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="lockin_bg">#FF0B0D12</color>
+    <color name="lockin_surface">#FF131720</color>
+    <color name="lockin_accent">#FF2EE59D</color>
+    <color name="ic_launcher_bg">#FF0F141E</color>
+</resources>
